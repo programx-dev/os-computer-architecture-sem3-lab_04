@@ -26,25 +26,11 @@ cd build
 ./parent < ../data/demo_basic.txt
 ```
 
-## Базовый strace
+## strace
 
 ```bash
-strace -f -o ../report/debug/strace_f.txt ./parent < ../data/demo_basic.txt
+strace -f -v -yy -o ../report/strace.log ./parent < ../data/demo_basic.txt
 ```
-
--f: следить за двумя дочерними процессами.
--o: сохранить трассу в файл. Без -o strace выводит её в stderr.
-В каталоге build находятся ./parent, ./child1 и ./child2. Знак < берёт ввод из файла.
-
-## Короткий strace
-
-```bash
-strace -f -e trace=pipe2,clone,dup2,execve,read,write,close,wait4,exit_group -o ../report/debug/strace_short.txt ./parent < ../data/demo_basic.txt
-```
-
--e trace=... оставляет только перечисленные системные вызовы:
-pipe2 — создание каналов; clone — создание детей; dup2 — перенаправление stdin и stdout; execve — запуск дочерних программ; read/write — обмен данными; close — закрытие концов каналов; wait4 — ожидание детей; exit_group — завершение процесса.
-В трассе также видны чтения libc и закрытия файлов загрузчиком.
 
 ## Показать PID через ps
 В первом терминале, находясь в build, запустить:

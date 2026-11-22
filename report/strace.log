@@ -1,0 +1,291 @@
+34342 execve("./parent", ["./parent"], ["SHELL=/bin/bash", "WSL2_GUI_APPS_ENABLED=1", "WSL_DISTRO_NAME=Ubuntu", "NAME=MACHCREATOR", "PERF_EXEC_PATH=/usr/lib/linux-to"..., "PWD=/home/pc/dev/mai/os-computer"..., "LOGNAME=pc", "HOME=/home/pc", "LANG=C.UTF-8", "WSL_INTEROP=/run/WSL/34326_inter"..., "WAYLAND_DISPLAY=wayland-0", "TERM=xterm-256color", "USER=pc", "DISPLAY=:0", "SHLVL=1", "XDG_RUNTIME_DIR=/run/user/1000", "DEBUGINFOD_URLS=https://debuginf"..., "WSLENV=", "XDG_DATA_DIRS=/usr/local/share:/"..., "PATH=/home/pc/.local/bin:/usr/lo"..., "DBUS_SESSION_BUS_ADDRESS=unix:pa"..., "HOSTTYPE=x86_64", "PULSE_SERVER=unix:/mnt/wslg/Puls"..., "OLDPWD=/home/pc/dev/mai/os-compu"..., "_=/usr/bin/strace"]) = 0
+34342 brk(NULL)                         = 0x649be1bc5000
+34342 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7ea8c5991000
+34342 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+34342 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+34342 fstat(3</etc/ld.so.cache>, {st_dev=makedev(0x8, 0x30), st_ino=1558, st_mode=S_IFREG|0644, st_nlink=1, st_uid=0, st_gid=0, st_blksize=4096, st_blocks=64, st_size=32708, st_atime=1795338399 /* 2026-11-22T12:06:39.221822873+0300 */, st_atime_nsec=221822873, st_mtime=1795338399 /* 2026-11-22T12:06:39.205822873+0300 */, st_mtime_nsec=205822873, st_ctime=1795338399 /* 2026-11-22T12:06:39.217822873+0300 */, st_ctime_nsec=217822873}) = 0
+34342 mmap(NULL, 32708, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0x7ea8c5989000
+34342 close(3</etc/ld.so.cache>)        = 0
+34342 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libc.so.6>
+34342 read(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0"..., 832) = 832
+34342 pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+34342 fstat(3</usr/lib/x86_64-linux-gnu/libc.so.6>, {st_dev=makedev(0x8, 0x30), st_ino=130288, st_mode=S_IFREG|0755, st_nlink=1, st_uid=0, st_gid=0, st_blksize=4096, st_blocks=4160, st_size=2129424, st_atime=1795280027 /* 2026-11-21T19:53:47.090307854+0300 */, st_atime_nsec=90307854, st_mtime=1793899106 /* 2026-11-05T20:18:26+0300 */, st_mtime_nsec=0, st_ctime=1794817924 /* 2026-11-16T11:32:04.008365105+0300 */, st_ctime_nsec=8365105}) = 0
+34342 pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+34342 mmap(NULL, 2174352, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0) = 0x7ea8c5600000
+34342 mmap(0x7ea8c5628000, 1609728, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x28000) = 0x7ea8c5628000
+34342 mmap(0x7ea8c57b1000, 323584, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x1b1000) = 0x7ea8c57b1000
+34342 mmap(0x7ea8c5800000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x1ff000) = 0x7ea8c5800000
+34342 mmap(0x7ea8c5806000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7ea8c5806000
+34342 close(3</usr/lib/x86_64-linux-gnu/libc.so.6>) = 0
+34342 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7ea8c5986000
+34342 arch_prctl(ARCH_SET_FS, 0x7ea8c5986740) = 0
+34342 set_tid_address(0x7ea8c5986a10)   = 34342
+34342 set_robust_list(0x7ea8c5986a20, 24) = 0
+34342 rseq(0x7ea8c5987060, 0x20, 0, 0x53053053) = 0
+34342 mprotect(0x7ea8c5800000, 16384, PROT_READ) = 0
+34342 mprotect(0x649bd0c70000, 4096, PROT_READ) = 0
+34342 mprotect(0x7ea8c59d1000, 8192, PROT_READ) = 0
+34342 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+34342 munmap(0x7ea8c5989000, 32708)     = 0
+34342 getrandom("\xea\x3d\x63\x12\x6b\xae\xd9\x54", 8, GRND_NONBLOCK) = 8
+34342 newfstatat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/dev/shm/sem.4tUo9S", 0x7fffaff28be0, AT_SYMLINK_NOFOLLOW) = -1 ENOENT (No such file or directory)
+34342 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/dev/shm/sem.4tUo9S", O_RDWR|O_CREAT|O_EXCL|O_NOFOLLOW|O_CLOEXEC, 0600) = 3</dev/shm/sem.4tUo9S>
+34342 write(3</dev/shm/sem.4tUo9S>, "\0\0\0\0\0\0\0\0\200\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 32) = 32
+34342 mmap(NULL, 32, PROT_READ|PROT_WRITE, MAP_SHARED, 3</dev/shm/sem.4tUo9S>, 0) = 0x7ea8c5990000
+34342 link("/dev/shm/sem.4tUo9S", "/dev/shm/sem.sem_buff_1") = 0
+34342 fstat(3</dev/shm/sem.4tUo9S>, {st_dev=makedev(0, 0x41), st_ino=2, st_mode=S_IFREG|0600, st_nlink=2, st_uid=1000, st_gid=1000, st_blksize=4096, st_blocks=8, st_size=32, st_atime=1795343588 /* 2026-11-22T13:33:08.199727727+0300 */, st_atime_nsec=199727727, st_mtime=1795343588 /* 2026-11-22T13:33:08.200072353+0300 */, st_mtime_nsec=200072353, st_ctime=1795343588 /* 2026-11-22T13:33:08.200347189+0300 */, st_ctime_nsec=200347189}) = 0
+34342 getrandom("\x59\xcf\x9c\x9c\x99\x1a\xaa\xa8", 8, GRND_NONBLOCK) = 8
+34342 brk(NULL)                         = 0x649be1bc5000
+34342 brk(0x649be1be6000)               = 0x649be1be6000
+34342 unlink("/dev/shm/sem.4tUo9S")     = 0
+34342 close(3</dev/shm/sem.4tUo9S>(deleted)) = 0
+34342 getrandom("\xbd\xf1\x3a\x00\xeb\xd3\x08\xa7", 8, GRND_NONBLOCK) = 8
+34342 newfstatat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/dev/shm/sem.F7xP2h", 0x7fffaff28be0, AT_SYMLINK_NOFOLLOW) = -1 ENOENT (No such file or directory)
+34342 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/dev/shm/sem.F7xP2h", O_RDWR|O_CREAT|O_EXCL|O_NOFOLLOW|O_CLOEXEC, 0600) = 3</dev/shm/sem.F7xP2h>
+34342 write(3</dev/shm/sem.F7xP2h>, "\0\0\0\0\0\0\0\0\200\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 32) = 32
+34342 mmap(NULL, 32, PROT_READ|PROT_WRITE, MAP_SHARED, 3</dev/shm/sem.F7xP2h>, 0) = 0x7ea8c598f000
+34342 link("/dev/shm/sem.F7xP2h", "/dev/shm/sem.sem_buff_2") = 0
+34342 fstat(3</dev/shm/sem.F7xP2h>, {st_dev=makedev(0, 0x41), st_ino=3, st_mode=S_IFREG|0600, st_nlink=2, st_uid=1000, st_gid=1000, st_blksize=4096, st_blocks=8, st_size=32, st_atime=1795343588 /* 2026-11-22T13:33:08.201702147+0300 */, st_atime_nsec=201702147, st_mtime=1795343588 /* 2026-11-22T13:33:08.201881794+0300 */, st_mtime_nsec=201881794, st_ctime=1795343588 /* 2026-11-22T13:33:08.202122996+0300 */, st_ctime_nsec=202122996}) = 0
+34342 unlink("/dev/shm/sem.F7xP2h")     = 0
+34342 close(3</dev/shm/sem.F7xP2h>(deleted)) = 0
+34342 getrandom("\xfb\xcc\x33\x5c\xd0\x12\x50\xd2", 8, GRND_NONBLOCK) = 8
+34342 newfstatat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/dev/shm/sem.JiYMhb", 0x7fffaff28be0, AT_SYMLINK_NOFOLLOW) = -1 ENOENT (No such file or directory)
+34342 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/dev/shm/sem.JiYMhb", O_RDWR|O_CREAT|O_EXCL|O_NOFOLLOW|O_CLOEXEC, 0600) = 3</dev/shm/sem.JiYMhb>
+34342 write(3</dev/shm/sem.JiYMhb>, "\0\0\0\0\0\0\0\0\200\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 32) = 32
+34342 mmap(NULL, 32, PROT_READ|PROT_WRITE, MAP_SHARED, 3</dev/shm/sem.JiYMhb>, 0) = 0x7ea8c598e000
+34342 link("/dev/shm/sem.JiYMhb", "/dev/shm/sem.sem_buff_3") = 0
+34342 fstat(3</dev/shm/sem.JiYMhb>, {st_dev=makedev(0, 0x41), st_ino=4, st_mode=S_IFREG|0600, st_nlink=2, st_uid=1000, st_gid=1000, st_blksize=4096, st_blocks=8, st_size=32, st_atime=1795343588 /* 2026-11-22T13:33:08.202835141+0300 */, st_atime_nsec=202835141, st_mtime=1795343588 /* 2026-11-22T13:33:08.203014812+0300 */, st_mtime_nsec=203014812, st_ctime=1795343588 /* 2026-11-22T13:33:08.203255704+0300 */, st_ctime_nsec=203255704}) = 0
+34342 unlink("/dev/shm/sem.JiYMhb")     = 0
+34342 close(3</dev/shm/sem.JiYMhb>(deleted)) = 0
+34342 munmap(0x7ea8c598e000, 32)        = 0
+34342 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/dev/shm/shm_ipc", O_RDWR|O_CREAT|O_EXCL|O_NOFOLLOW|O_CLOEXEC, 0600) = 3</dev/shm/shm_ipc>
+34342 ftruncate(3</dev/shm/shm_ipc>, 12320) = 0
+34342 mmap(NULL, 12320, PROT_READ|PROT_WRITE, MAP_SHARED, 3</dev/shm/shm_ipc>, 0) = 0x7ea8c598b000
+34342 close(3</dev/shm/shm_ipc>)        = 0
+34342 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7ea8c5986a10) = 34343
+34343 set_robust_list(0x7ea8c5986a20, 24 <unfinished ...>
+34342 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+34343 <... set_robust_list resumed>)    = 0
+34343 execve("./child1", ["child1"], ["SHELL=/bin/bash", "WSL2_GUI_APPS_ENABLED=1", "WSL_DISTRO_NAME=Ubuntu", "NAME=MACHCREATOR", "PERF_EXEC_PATH=/usr/lib/linux-to"..., "PWD=/home/pc/dev/mai/os-computer"..., "LOGNAME=pc", "HOME=/home/pc", "LANG=C.UTF-8", "WSL_INTEROP=/run/WSL/34326_inter"..., "WAYLAND_DISPLAY=wayland-0", "TERM=xterm-256color", "USER=pc", "DISPLAY=:0", "SHLVL=1", "XDG_RUNTIME_DIR=/run/user/1000", "DEBUGINFOD_URLS=https://debuginf"..., "WSLENV=", "XDG_DATA_DIRS=/usr/local/share:/"..., "PATH=/home/pc/.local/bin:/usr/lo"..., "DBUS_SESSION_BUS_ADDRESS=unix:pa"..., "HOSTTYPE=x86_64", "PULSE_SERVER=unix:/mnt/wslg/Puls"..., "OLDPWD=/home/pc/dev/mai/os-compu"..., "_=/usr/bin/strace"] <unfinished ...>
+34342 <... clone resumed>, child_tidptr=0x7ea8c5986a10) = 34344
+34342 read(0</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/data/demo_basic.txt>,  <unfinished ...>
+34344 set_robust_list(0x7ea8c5986a20, 24) = 0
+34344 execve("./child2", ["child2"], ["SHELL=/bin/bash", "WSL2_GUI_APPS_ENABLED=1", "WSL_DISTRO_NAME=Ubuntu", "NAME=MACHCREATOR", "PERF_EXEC_PATH=/usr/lib/linux-to"..., "PWD=/home/pc/dev/mai/os-computer"..., "LOGNAME=pc", "HOME=/home/pc", "LANG=C.UTF-8", "WSL_INTEROP=/run/WSL/34326_inter"..., "WAYLAND_DISPLAY=wayland-0", "TERM=xterm-256color", "USER=pc", "DISPLAY=:0", "SHLVL=1", "XDG_RUNTIME_DIR=/run/user/1000", "DEBUGINFOD_URLS=https://debuginf"..., "WSLENV=", "XDG_DATA_DIRS=/usr/local/share:/"..., "PATH=/home/pc/.local/bin:/usr/lo"..., "DBUS_SESSION_BUS_ADDRESS=unix:pa"..., "HOSTTYPE=x86_64", "PULSE_SERVER=unix:/mnt/wslg/Puls"..., "OLDPWD=/home/pc/dev/mai/os-compu"..., "_=/usr/bin/strace"] <unfinished ...>
+34342 <... read resumed>"Hello world\tOS\nsecond line\n", 4096) = 27
+34342 futex(0x7ea8c5990000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+34343 <... execve resumed>)             = 0
+34343 brk(NULL)                         = 0x57e8aa2ca000
+34344 <... execve resumed>)             = 0
+34343 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+34344 brk(NULL <unfinished ...>
+34343 <... mmap resumed>)               = 0x743b286c4000
+34344 <... brk resumed>)                = 0x574a745c1000
+34343 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+34344 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+34343 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+34344 <... mmap resumed>)               = 0x7f46f1c5d000
+34343 <... openat resumed>)             = 3</etc/ld.so.cache>
+34344 access("/etc/ld.so.preload", R_OK <unfinished ...>
+34343 fstat(3</etc/ld.so.cache>,  <unfinished ...>
+34344 <... access resumed>)             = -1 ENOENT (No such file or directory)
+34343 <... fstat resumed>{st_dev=makedev(0x8, 0x30), st_ino=1558, st_mode=S_IFREG|0644, st_nlink=1, st_uid=0, st_gid=0, st_blksize=4096, st_blocks=64, st_size=32708, st_atime=1795338399 /* 2026-11-22T12:06:39.221822873+0300 */, st_atime_nsec=221822873, st_mtime=1795338399 /* 2026-11-22T12:06:39.205822873+0300 */, st_mtime_nsec=205822873, st_ctime=1795338399 /* 2026-11-22T12:06:39.217822873+0300 */, st_ctime_nsec=217822873}) = 0
+34344 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+34343 mmap(NULL, 32708, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0 <unfinished ...>
+34344 <... openat resumed>)             = 3</etc/ld.so.cache>
+34343 <... mmap resumed>)               = 0x743b286bc000
+34344 fstat(3</etc/ld.so.cache>,  <unfinished ...>
+34343 close(3</etc/ld.so.cache> <unfinished ...>
+34344 <... fstat resumed>{st_dev=makedev(0x8, 0x30), st_ino=1558, st_mode=S_IFREG|0644, st_nlink=1, st_uid=0, st_gid=0, st_blksize=4096, st_blocks=64, st_size=32708, st_atime=1795338399 /* 2026-11-22T12:06:39.221822873+0300 */, st_atime_nsec=221822873, st_mtime=1795338399 /* 2026-11-22T12:06:39.205822873+0300 */, st_mtime_nsec=205822873, st_ctime=1795338399 /* 2026-11-22T12:06:39.217822873+0300 */, st_ctime_nsec=217822873}) = 0
+34343 <... close resumed>)              = 0
+34344 mmap(NULL, 32708, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0 <unfinished ...>
+34343 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+34344 <... mmap resumed>)               = 0x7f46f1c55000
+34343 <... openat resumed>)             = 3</usr/lib/x86_64-linux-gnu/libc.so.6>
+34344 close(3</etc/ld.so.cache> <unfinished ...>
+34343 read(3</usr/lib/x86_64-linux-gnu/libc.so.6>,  <unfinished ...>
+34344 <... close resumed>)              = 0
+34343 <... read resumed>"\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0"..., 832) = 832
+34344 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+34343 pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>,  <unfinished ...>
+34344 <... openat resumed>)             = 3</usr/lib/x86_64-linux-gnu/libc.so.6>
+34343 <... pread64 resumed>"\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+34344 read(3</usr/lib/x86_64-linux-gnu/libc.so.6>,  <unfinished ...>
+34343 fstat(3</usr/lib/x86_64-linux-gnu/libc.so.6>,  <unfinished ...>
+34344 <... read resumed>"\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0"..., 832) = 832
+34343 <... fstat resumed>{st_dev=makedev(0x8, 0x30), st_ino=130288, st_mode=S_IFREG|0755, st_nlink=1, st_uid=0, st_gid=0, st_blksize=4096, st_blocks=4160, st_size=2129424, st_atime=1795280027 /* 2026-11-21T19:53:47.090307854+0300 */, st_atime_nsec=90307854, st_mtime=1793899106 /* 2026-11-05T20:18:26+0300 */, st_mtime_nsec=0, st_ctime=1794817924 /* 2026-11-16T11:32:04.008365105+0300 */, st_ctime_nsec=8365105}) = 0
+34344 pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>,  <unfinished ...>
+34343 pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>,  <unfinished ...>
+34344 <... pread64 resumed>"\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+34343 <... pread64 resumed>"\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+34344 fstat(3</usr/lib/x86_64-linux-gnu/libc.so.6>,  <unfinished ...>
+34343 mmap(NULL, 2174352, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0 <unfinished ...>
+34344 <... fstat resumed>{st_dev=makedev(0x8, 0x30), st_ino=130288, st_mode=S_IFREG|0755, st_nlink=1, st_uid=0, st_gid=0, st_blksize=4096, st_blocks=4160, st_size=2129424, st_atime=1795280027 /* 2026-11-21T19:53:47.090307854+0300 */, st_atime_nsec=90307854, st_mtime=1793899106 /* 2026-11-05T20:18:26+0300 */, st_mtime_nsec=0, st_ctime=1794817924 /* 2026-11-16T11:32:04.008365105+0300 */, st_ctime_nsec=8365105}) = 0
+34343 <... mmap resumed>)               = 0x743b28400000
+34344 pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>,  <unfinished ...>
+34343 mmap(0x743b28428000, 1609728, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x28000 <unfinished ...>
+34344 <... pread64 resumed>"\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+34343 <... mmap resumed>)               = 0x743b28428000
+34344 mmap(NULL, 2174352, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0 <unfinished ...>
+34343 mmap(0x743b285b1000, 323584, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x1b1000 <unfinished ...>
+34344 <... mmap resumed>)               = 0x7f46f1a00000
+34343 <... mmap resumed>)               = 0x743b285b1000
+34344 mmap(0x7f46f1a28000, 1609728, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x28000 <unfinished ...>
+34343 mmap(0x743b28600000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x1ff000 <unfinished ...>
+34344 <... mmap resumed>)               = 0x7f46f1a28000
+34344 mmap(0x7f46f1bb1000, 323584, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x1b1000 <unfinished ...>
+34343 <... mmap resumed>)               = 0x743b28600000
+34344 <... mmap resumed>)               = 0x7f46f1bb1000
+34343 mmap(0x743b28606000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+34344 mmap(0x7f46f1c00000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x1ff000 <unfinished ...>
+34343 <... mmap resumed>)               = 0x743b28606000
+34344 <... mmap resumed>)               = 0x7f46f1c00000
+34344 mmap(0x7f46f1c06000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+34343 close(3</usr/lib/x86_64-linux-gnu/libc.so.6> <unfinished ...>
+34344 <... mmap resumed>)               = 0x7f46f1c06000
+34343 <... close resumed>)              = 0
+34344 close(3</usr/lib/x86_64-linux-gnu/libc.so.6> <unfinished ...>
+34343 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+34344 <... close resumed>)              = 0
+34343 <... mmap resumed>)               = 0x743b286b9000
+34344 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+34343 arch_prctl(ARCH_SET_FS, 0x743b286b9740 <unfinished ...>
+34344 <... mmap resumed>)               = 0x7f46f1c52000
+34343 <... arch_prctl resumed>)         = 0
+34344 arch_prctl(ARCH_SET_FS, 0x7f46f1c52740 <unfinished ...>
+34343 set_tid_address(0x743b286b9a10 <unfinished ...>
+34344 <... arch_prctl resumed>)         = 0
+34343 <... set_tid_address resumed>)    = 34343
+34344 set_tid_address(0x7f46f1c52a10 <unfinished ...>
+34343 set_robust_list(0x743b286b9a20, 24 <unfinished ...>
+34344 <... set_tid_address resumed>)    = 34344
+34343 <... set_robust_list resumed>)    = 0
+34344 set_robust_list(0x7f46f1c52a20, 24 <unfinished ...>
+34343 rseq(0x743b286ba060, 0x20, 0, 0x53053053 <unfinished ...>
+34344 <... set_robust_list resumed>)    = 0
+34343 <... rseq resumed>)               = 0
+34344 rseq(0x7f46f1c53060, 0x20, 0, 0x53053053) = 0
+34343 mprotect(0x743b28600000, 16384, PROT_READ <unfinished ...>
+34344 mprotect(0x7f46f1c00000, 16384, PROT_READ <unfinished ...>
+34343 <... mprotect resumed>)           = 0
+34344 <... mprotect resumed>)           = 0
+34343 mprotect(0x57e86f4f8000, 4096, PROT_READ <unfinished ...>
+34344 mprotect(0x574a44f32000, 4096, PROT_READ) = 0
+34343 <... mprotect resumed>)           = 0
+34344 mprotect(0x7f46f1c9d000, 8192, PROT_READ <unfinished ...>
+34343 mprotect(0x743b28704000, 8192, PROT_READ <unfinished ...>
+34344 <... mprotect resumed>)           = 0
+34343 <... mprotect resumed>)           = 0
+34344 prlimit64(0, RLIMIT_STACK, NULL,  <unfinished ...>
+34343 prlimit64(0, RLIMIT_STACK, NULL,  <unfinished ...>
+34344 <... prlimit64 resumed>{rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+34343 <... prlimit64 resumed>{rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+34344 munmap(0x7f46f1c55000, 32708 <unfinished ...>
+34343 munmap(0x743b286bc000, 32708 <unfinished ...>
+34344 <... munmap resumed>)             = 0
+34343 <... munmap resumed>)             = 0
+34344 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/dev/shm/sem.sem_buff_1", O_RDWR|O_NOFOLLOW|O_CLOEXEC <unfinished ...>
+34343 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/dev/shm/sem.sem_buff_2", O_RDWR|O_NOFOLLOW|O_CLOEXEC <unfinished ...>
+34344 <... openat resumed>)             = 3</dev/shm/sem.sem_buff_1>
+34343 <... openat resumed>)             = 3</dev/shm/sem.sem_buff_2>
+34344 fstat(3</dev/shm/sem.sem_buff_1>,  <unfinished ...>
+34343 fstat(3</dev/shm/sem.sem_buff_2>,  <unfinished ...>
+34344 <... fstat resumed>{st_dev=makedev(0, 0x41), st_ino=2, st_mode=S_IFREG|0600, st_nlink=1, st_uid=1000, st_gid=1000, st_blksize=4096, st_blocks=8, st_size=32, st_atime=1795343588 /* 2026-11-22T13:33:08.199727727+0300 */, st_atime_nsec=199727727, st_mtime=1795343588 /* 2026-11-22T13:33:08.200072353+0300 */, st_mtime_nsec=200072353, st_ctime=1795343588 /* 2026-11-22T13:33:08.201136883+0300 */, st_ctime_nsec=201136883}) = 0
+34343 <... fstat resumed>{st_dev=makedev(0, 0x41), st_ino=3, st_mode=S_IFREG|0600, st_nlink=1, st_uid=1000, st_gid=1000, st_blksize=4096, st_blocks=8, st_size=32, st_atime=1795343588 /* 2026-11-22T13:33:08.201702147+0300 */, st_atime_nsec=201702147, st_mtime=1795343588 /* 2026-11-22T13:33:08.201881794+0300 */, st_mtime_nsec=201881794, st_ctime=1795343588 /* 2026-11-22T13:33:08.202396990+0300 */, st_ctime_nsec=202396990}) = 0
+34344 getrandom( <unfinished ...>
+34343 getrandom( <unfinished ...>
+34344 <... getrandom resumed>"\x8e\x18\xd8\x11\x20\xfc\x0e\xe0", 8, GRND_NONBLOCK) = 8
+34343 <... getrandom resumed>"\x2d\xdd\xa3\x43\x9f\x8c\xde\x2a", 8, GRND_NONBLOCK) = 8
+34344 brk(NULL <unfinished ...>
+34343 brk(NULL <unfinished ...>
+34344 <... brk resumed>)                = 0x574a745c1000
+34343 <... brk resumed>)                = 0x57e8aa2ca000
+34344 brk(0x574a745e2000 <unfinished ...>
+34343 brk(0x57e8aa2eb000 <unfinished ...>
+34344 <... brk resumed>)                = 0x574a745e2000
+34343 <... brk resumed>)                = 0x57e8aa2eb000
+34344 mmap(NULL, 32, PROT_READ|PROT_WRITE, MAP_SHARED, 3</dev/shm/sem.sem_buff_1>, 0 <unfinished ...>
+34343 mmap(NULL, 32, PROT_READ|PROT_WRITE, MAP_SHARED, 3</dev/shm/sem.sem_buff_2>, 0 <unfinished ...>
+34344 <... mmap resumed>)               = 0x7f46f1c5c000
+34343 <... mmap resumed>)               = 0x743b286c3000
+34344 close(3</dev/shm/sem.sem_buff_1> <unfinished ...>
+34343 close(3</dev/shm/sem.sem_buff_2> <unfinished ...>
+34344 <... close resumed>)              = 0
+34343 <... close resumed>)              = 0
+34344 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/dev/shm/sem.sem_buff_3", O_RDWR|O_NOFOLLOW|O_CLOEXEC <unfinished ...>
+34343 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/dev/shm/sem.sem_buff_3", O_RDWR|O_NOFOLLOW|O_CLOEXEC <unfinished ...>
+34344 <... openat resumed>)             = 3</dev/shm/sem.sem_buff_3>
+34343 <... openat resumed>)             = 3</dev/shm/sem.sem_buff_3>
+34344 fstat(3</dev/shm/sem.sem_buff_3>,  <unfinished ...>
+34343 fstat(3</dev/shm/sem.sem_buff_3>,  <unfinished ...>
+34344 <... fstat resumed>{st_dev=makedev(0, 0x41), st_ino=4, st_mode=S_IFREG|0600, st_nlink=1, st_uid=1000, st_gid=1000, st_blksize=4096, st_blocks=8, st_size=32, st_atime=1795343588 /* 2026-11-22T13:33:08.202835141+0300 */, st_atime_nsec=202835141, st_mtime=1795343588 /* 2026-11-22T13:33:08.203014812+0300 */, st_mtime_nsec=203014812, st_ctime=1795343588 /* 2026-11-22T13:33:08.203533868+0300 */, st_ctime_nsec=203533868}) = 0
+34343 <... fstat resumed>{st_dev=makedev(0, 0x41), st_ino=4, st_mode=S_IFREG|0600, st_nlink=1, st_uid=1000, st_gid=1000, st_blksize=4096, st_blocks=8, st_size=32, st_atime=1795343588 /* 2026-11-22T13:33:08.202835141+0300 */, st_atime_nsec=202835141, st_mtime=1795343588 /* 2026-11-22T13:33:08.203014812+0300 */, st_mtime_nsec=203014812, st_ctime=1795343588 /* 2026-11-22T13:33:08.203533868+0300 */, st_ctime_nsec=203533868}) = 0
+34344 mmap(NULL, 32, PROT_READ|PROT_WRITE, MAP_SHARED, 3</dev/shm/sem.sem_buff_3>, 0 <unfinished ...>
+34343 mmap(NULL, 32, PROT_READ|PROT_WRITE, MAP_SHARED, 3</dev/shm/sem.sem_buff_3>, 0 <unfinished ...>
+34344 <... mmap resumed>)               = 0x7f46f1c5b000
+34343 <... mmap resumed>)               = 0x743b286c2000
+34344 close(3</dev/shm/sem.sem_buff_3> <unfinished ...>
+34343 close(3</dev/shm/sem.sem_buff_3> <unfinished ...>
+34344 <... close resumed>)              = 0
+34343 <... close resumed>)              = 0
+34344 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/dev/shm/shm_ipc", O_RDWR|O_NOFOLLOW|O_CLOEXEC <unfinished ...>
+34343 openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/build>, "/dev/shm/shm_ipc", O_RDWR|O_NOFOLLOW|O_CLOEXEC <unfinished ...>
+34344 <... openat resumed>)             = 3</dev/shm/shm_ipc>
+34343 <... openat resumed>)             = 3</dev/shm/shm_ipc>
+34344 mmap(NULL, 12320, PROT_READ|PROT_WRITE, MAP_SHARED, 3</dev/shm/shm_ipc>, 0 <unfinished ...>
+34343 mmap(NULL, 12320, PROT_READ|PROT_WRITE, MAP_SHARED, 3</dev/shm/shm_ipc>, 0 <unfinished ...>
+34344 <... mmap resumed>)               = 0x7f46f1c57000
+34344 close(3</dev/shm/shm_ipc> <unfinished ...>
+34343 <... mmap resumed>)               = 0x743b286be000
+34344 <... close resumed>)              = 0
+34343 close(3</dev/shm/shm_ipc> <unfinished ...>
+34344 futex(0x7f46f1c5b000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+34343 <... close resumed>)              = 0
+34343 futex(0x743b286c2000, FUTEX_WAKE, 1 <unfinished ...>
+34344 <... futex resumed>)              = 0
+34343 <... futex resumed>)              = 1
+34344 futex(0x7f46f1c5c000, FUTEX_WAKE, 1 <unfinished ...>
+34343 futex(0x743b286c3000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+34342 <... futex resumed>)              = 0
+34344 <... futex resumed>)              = 1
+34342 write(1<pipe:[303045]>, "HELLO_WORLD_OS_SECOND_LINE_", 27 <unfinished ...>
+34344 futex(0x7f46f1c5b000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+34342 <... write resumed>)              = 27
+34342 read(0</home/pc/dev/mai/os-computer-architecture-sem3/lab_04/data/demo_basic.txt>, "", 4096) = 0
+34342 futex(0x7ea8c598f000, FUTEX_WAKE, 1) = 1
+34343 <... futex resumed>)              = 0
+34342 futex(0x7ea8c5990000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+34343 futex(0x743b286c2000, FUTEX_WAKE, 1 <unfinished ...>
+34344 <... futex resumed>)              = 0
+34343 <... futex resumed>)              = 1
+34344 futex(0x7f46f1c5c000, FUTEX_WAKE, 1) = 1
+34342 <... futex resumed>)              = 0
+34343 munmap(0x743b286c3000, 32 <unfinished ...>
+34342 wait4(34343,  <unfinished ...>
+34344 munmap(0x7f46f1c5c000, 32 <unfinished ...>
+34343 <... munmap resumed>)             = 0
+34344 <... munmap resumed>)             = 0
+34343 munmap(0x743b286c2000, 32 <unfinished ...>
+34344 munmap(0x7f46f1c5b000, 32)        = 0
+34343 <... munmap resumed>)             = 0
+34344 munmap(0x7f46f1c57000, 12320 <unfinished ...>
+34343 munmap(0x743b286be000, 12320 <unfinished ...>
+34344 <... munmap resumed>)             = 0
+34343 <... munmap resumed>)             = 0
+34344 exit_group(0 <unfinished ...>
+34343 exit_group(0 <unfinished ...>
+34344 <... exit_group resumed>)         = ?
+34343 <... exit_group resumed>)         = ?
+34344 +++ exited with 0 +++
+34343 +++ exited with 0 +++
+34342 <... wait4 resumed>[{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 34343
+34342 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=34344, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+34342 wait4(34344, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 34344
+34342 munmap(0x7ea8c5990000, 32)        = 0
+34342 munmap(0x7ea8c598f000, 32)        = 0
+34342 unlink("/dev/shm/sem.sem_buff_1") = 0
+34342 unlink("/dev/shm/sem.sem_buff_2") = 0
+34342 unlink("/dev/shm/sem.sem_buff_3") = 0
+34342 munmap(0x7ea8c598b000, 12320)     = 0
+34342 unlink("/dev/shm/shm_ipc")        = 0
+34342 exit_group(0)                     = ?
+34342 +++ exited with 0 +++

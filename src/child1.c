@@ -1,6 +1,5 @@
 #include "shared.h"
 #include <ctype.h>
-#include <errno.h>
 #include <fcntl.h>
 #include <semaphore.h>
 #include <stdbool.h>
